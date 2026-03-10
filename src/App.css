@@ -1,0 +1,61 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Wizard Card Container */
+.magic-card {
+  background: rgba(20, 24, 35, 0.9);
+  border: 2px solid #d4af37;
+  border-radius: 15px;
+  padding: 2.5rem;
+  margin: 2rem auto;
+  box-shadow: 0 0 30px rgba(212, 175, 55, 0.15);
+  width: 90%;
+  max-width: 550px;
+  transition: transform 0.3s ease;
+}
+
+.magic-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 40px rgba(212, 175, 55, 0.25);
+}
+
+/* Navigation Styling */
+nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  background: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(10px);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+/* Form Specifics */
+form {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+label {
+  margin-top: 1rem;
+  color: #d4af37;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+
+/* Error Surface */
+.error-flame {
+  background: rgba(255, 77, 77, 0.1);
+  padding: 5px 10px;
+  border-left: 3px solid #ff4d4d;
+  margin-top: 8px;
+  border-radius: 0 4px 4px 0;
+}
